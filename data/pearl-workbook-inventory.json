@@ -1,0 +1,560 @@
+{
+  "spaces": [
+    {
+      "type": "Core Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Flex Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Flex Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Shared Support Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Large Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Large Lab"
+    },
+    {
+      "type": "Large Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Small Lab"
+    },
+    {
+      "type": "Medium Lab"
+    },
+    {
+      "type": "Glass Wash / AutoClave"
+    },
+    {
+      "type": "Equipment"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Lobby / Management"
+    },
+    {
+      "type": "Conference"
+    },
+    {
+      "type": "Cafe"
+    },
+    {
+      "type": "Wellness"
+    },
+    {
+      "type": "Phone"
+    },
+    {
+      "type": "Phone"
+    },
+    {
+      "type": "Wellness"
+    },
+    {
+      "type": "Women"
+    },
+    {
+      "type": "Men"
+    },
+    {
+      "type": "AV / IT"
+    },
+    {
+      "type": "Electrical"
+    },
+    {
+      "type": "Elevator Lobby"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Mail"
+    },
+    {
+      "type": "Gas"
+    },
+    {
+      "type": "Shared Work Space"
+    },
+    {
+      "type": "Copy"
+    },
+    {
+      "type": "IT"
+    },
+    {
+      "type": "Collaboration Space"
+    },
+    {
+      "type": "Shared Work Space"
+    },
+    {
+      "type": "Closet"
+    },
+    {
+      "type": "Office"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    },
+    {
+      "type": "Corridor"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Biological Safety Cabinet"
+    },
+    {
+      "name": "CO2 Incubator"
+    },
+    {
+      "name": "Sorvall ST8FR Centrifuge"
+    },
+    {
+      "name": "Isotemp 5L Water Bath"
+    },
+    {
+      "name": "Basic Vortex Mixer"
+    },
+    {
+      "name": "Tri Inverted Microscope"
+    },
+    {
+      "name": "Tuttnauer Autoclave 5075HSG"
+    },
+    {
+      "name": "Labconco Glasswasher"
+    },
+    {
+      "name": "Scotsman Ice Maker"
+    },
+    {
+      "name": "Milli-Q IQ 7015 Water System"
+    },
+    {
+      "name": "TSX -30 C Freezer"
+    },
+    {
+      "name": "TSX Lab Refrigerator"
+    },
+    {
+      "name": "TSX -80 C ULT Freezer"
+    },
+    {
+      "name": "FormLabs 4B Medical Package"
+    },
+    {
+      "name": "FormLabs Washer"
+    },
+    {
+      "name": "FormLabs Cure"
+    },
+    {
+      "name": "Bambu 3D Printer"
+    },
+    {
+      "name": "Mayku Replicator"
+    },
+    {
+      "name": "Epilog Edge Laser Cutter"
+    },
+    {
+      "name": "Tormach CNC Milling Machine"
+    },
+    {
+      "name": "Artec 3D Scanner"
+    },
+    {
+      "name": "Kobalt Air Compressor"
+    }
+  ],
+  "desks": [
+    {
+      "space": "R717",
+      "number": 19,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 20,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 21,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 22,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 23,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 24,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 25,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 26,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 27,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 28,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 29,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 30,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 31,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 32,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 33,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 34,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 35,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 36,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 37,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 38,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 39,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 40,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 41,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 42,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 43,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R717",
+      "number": 44,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 1,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 2,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 3,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 4,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 5,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 6,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 7,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 8,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 9,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 10,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 11,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 12,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 13,
+      "status": "Available",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 14,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 15,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 16,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 17,
+      "status": "Occupied",
+      "availability_verified": true
+    },
+    {
+      "space": "R721",
+      "number": 18,
+      "status": "Occupied",
+      "availability_verified": true
+    }
+  ]
+}

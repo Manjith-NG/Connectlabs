@@ -1,0 +1,15 @@
+node_modules/
+/public/matterport-bundle/
+dist/
+.env
+.env.*
+!.env.example
+!supabase/functions/.env.example
+playwright-report/
+test-results/
+supabase/.temp/
+*.tsbuildinfo
+/artifacts/private-tracker-*/
+/.cache/preview-speech/
+__pycache__/
+*.pyc
